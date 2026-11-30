@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2949590,
       "digest": "sha256:41d4cedb530be55a26e519953e362fa90849fe9e29cc17c5f543b0d785b10bfb",
-      "download_count": 381,
+      "download_count": 382,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:34Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-amd64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2628447,
       "digest": "sha256:6ef42aab884311f3f9bd8a0a05a2b0f5a887cfa8eb8a027a8effaf4c78cfa3d4",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-03-23T02:37:38Z",
       "updated_at": "2026-03-23T02:37:42Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-arm64.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 2627804,
       "digest": "sha256:d895afc34bae26389556c64c4f6e9ffd04c199b46beff8cdbc32cf28532ba7c5",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-03-23T02:39:29Z",
       "updated_at": "2026-03-23T02:39:36Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g_0.31.2_arm64.deb"
