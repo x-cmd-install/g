@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2677288,
       "digest": "sha256:0e31c01a9d2b4ed5c555256cf9119663c36755282733dbfcf2971443a636c94e",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:29Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-386.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2949590,
       "digest": "sha256:41d4cedb530be55a26e519953e362fa90849fe9e29cc17c5f543b0d785b10bfb",
-      "download_count": 405,
+      "download_count": 409,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:34Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-amd64.tar.gz"
