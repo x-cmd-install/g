@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2333,
       "digest": "sha256:ff7a8ec3fa16099732fc205530768271cbfc44e476a216025c51a6061c91d2b7",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:19Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/checksum.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8518192,
       "digest": "sha256:78fe2260138f251157c447a7bf98a19966922b906188ea6a85ce6c3a41e7cb26",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-03-23T02:37:58Z",
       "updated_at": "2026-03-23T02:38:26Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-darwin-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3205570,
       "digest": "sha256:102b0e1ddc1baa68714162850b554b4836b29ef24c9041fa6888f5c83c91c460",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:34Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Darwin-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8035234,
       "digest": "sha256:a8b83c197098f4ab1a3c561e0f9bca74d03c3848777ae065fc71f6c3934f0dd1",
-      "download_count": 31,
+      "download_count": 33,
       "created_at": "2026-03-23T02:38:05Z",
       "updated_at": "2026-03-23T02:38:39Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-darwin-arm64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2925944,
       "digest": "sha256:719e37501bc422383018c93c1007c7af0ea11f7d6b048df17240e86c28ad2d42",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:34Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Darwin-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8002146,
       "digest": "sha256:ea99d56349564c90792ecb6e033bac5603c5ecaed8a3ab7cf9fb0e985bbec12d",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-03-23T02:38:09Z",
       "updated_at": "2026-03-23T02:38:41Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-full"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2755604,
       "digest": "sha256:6255be408ff62cb4e7d31a339019d03b304def5f6a159c1ff6407b08faae63d7",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-03-23T02:38:13Z",
       "updated_at": "2026-03-23T02:38:33Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-linux-386"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2677288,
       "digest": "sha256:0e31c01a9d2b4ed5c555256cf9119663c36755282733dbfcf2971443a636c94e",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:29Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-386.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3039908,
       "digest": "sha256:f20d6a904e2dd41cbdb386c4d835f076d2aa471ceef9af7ae1eee8a0eddf4426",
-      "download_count": 192,
+      "download_count": 194,
       "created_at": "2026-03-23T02:38:17Z",
       "updated_at": "2026-03-23T02:38:34Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-linux-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2949590,
       "digest": "sha256:41d4cedb530be55a26e519953e362fa90849fe9e29cc17c5f543b0d785b10bfb",
-      "download_count": 423,
+      "download_count": 429,
       "created_at": "2026-03-23T02:37:19Z",
       "updated_at": "2026-03-23T02:37:34Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2738212,
       "digest": "sha256:c696a92d9f76db3b1d366632b357f422d3e7910ffb74092af73d023ba53ee0fa",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-03-23T02:38:41Z",
       "updated_at": "2026-03-23T02:38:45Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-linux-arm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 2645484,
       "digest": "sha256:33983af0089135df0bb5537a7e0119699dffc247a260c443fce416dce13b8461",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-03-23T02:37:34Z",
       "updated_at": "2026-03-23T02:37:38Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-arm.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2725944,
       "digest": "sha256:76e1b487f18e84a087a737fd0f3a1ca5e6b2471f3717f9fe07360f8b903fb4dc",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-03-23T02:38:44Z",
       "updated_at": "2026-03-23T02:38:49Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-linux-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2628447,
       "digest": "sha256:6ef42aab884311f3f9bd8a0a05a2b0f5a887cfa8eb8a027a8effaf4c78cfa3d4",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-03-23T02:37:38Z",
       "updated_at": "2026-03-23T02:37:42Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-arm64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 8323234,
       "digest": "sha256:9d63e904a64916abe070b00594d9acab46b55e0bbf3d4545967126cf090b77f5",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-03-23T02:38:49Z",
       "updated_at": "2026-03-23T02:39:05Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-linux-loong64"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2977165,
       "digest": "sha256:de8beac1e4d208c41d51925902dce46b7342400132b3ff33423ec22ff8882e30",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-03-23T02:37:41Z",
       "updated_at": "2026-03-23T02:37:46Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Linux-loong64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 2885632,
       "digest": "sha256:ec08b8795f96b8b90a6ca3868b4b5fcba1e040c46edb00dde527136b3c5882e7",
-      "download_count": 42,
+      "download_count": 44,
       "created_at": "2026-03-23T02:38:56Z",
       "updated_at": "2026-03-23T02:39:09Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-windows-386.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2753437,
       "digest": "sha256:0361c91be37e6720526617372857b954f6d010cb7107e13fe363d1d6cd6898a9",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-03-23T02:37:46Z",
       "updated_at": "2026-03-23T02:37:50Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Windows-386.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 3187712,
       "digest": "sha256:92adbdc16e62220dbd5673824b6ec689d21d3888e1853a9ee05a2b0fd5009240",
-      "download_count": 85,
+      "download_count": 87,
       "created_at": "2026-03-23T02:38:58Z",
       "updated_at": "2026-03-23T02:39:12Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-windows-amd64.exe"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 3036246,
       "digest": "sha256:7dd6fdfec9ee9c8633607231323be23e7f59c089715c45df6946614e21cc6a18",
-      "download_count": 48,
+      "download_count": 50,
       "created_at": "2026-03-23T02:37:50Z",
       "updated_at": "2026-03-23T02:37:54Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Windows-amd64.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 8159232,
       "digest": "sha256:de457d9a437821bd89294325ddc1f845eed61560399c9d5c9a7a54e0eaeb5d07",
-      "download_count": 24,
+      "download_count": 26,
       "created_at": "2026-03-23T02:39:01Z",
       "updated_at": "2026-03-23T02:39:23Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-windows-arm64.exe"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 2914664,
       "digest": "sha256:85dc63193c0df1afc0a1ac390ed75956696d78c9c3ca448be5f17f81d24adc29",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-03-23T02:37:54Z",
       "updated_at": "2026-03-23T02:37:58Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g-Windows-arm64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 2680876,
       "digest": "sha256:7d5ecb730a3a7228afa1bcc4ecf831fe0841250e20975eefe8bbdd67d78a6cdf",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-03-23T02:39:06Z",
       "updated_at": "2026-03-23T02:39:15Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g_0.31.2_386.deb"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 2951124,
       "digest": "sha256:f6e354d7e642697d4c4eaada6de85957806c03c9a02921162d1b8770d72d0474",
-      "download_count": 57,
+      "download_count": 67,
       "created_at": "2026-03-23T02:39:22Z",
       "updated_at": "2026-03-23T02:39:27Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g_0.31.2_amd64.deb"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2646744,
       "digest": "sha256:8cea3bed7646a9029d494795912926cdbc3b3cbe1507ff72d786aa3c8a25af07",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-03-23T02:39:26Z",
       "updated_at": "2026-03-23T02:39:30Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g_0.31.2_arm.deb"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 2627804,
       "digest": "sha256:d895afc34bae26389556c64c4f6e9ffd04c199b46beff8cdbc32cf28532ba7c5",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-03-23T02:39:29Z",
       "updated_at": "2026-03-23T02:39:36Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g_0.31.2_arm64.deb"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 2119440,
       "digest": "sha256:7013798540fc6bcf069cc9dade3f4f15b64ca9721e6ea634404ca4932da95ff1",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-03-23T02:39:31Z",
       "updated_at": "2026-03-23T02:39:37Z",
       "browser_download_url": "https://github.com/equationzhao/g/releases/download/v0.31.2/g_0.31.2_loong64.deb"
